@@ -14,7 +14,7 @@ At least one of the sensors of the Lynsyn board must be connected to the device 
 
 # Power Profiling an Application
 
-Open the lynsyn_viewer application by pressing Alt-F2 and then typing lynsyn_viewer.  The following window should appear:
+Open the lynsyn_viewer application.  In Ubuntu press Alt-F2 and then typing lynsyn_viewer.  In windows, start the application from the Lynsyn folder.  The following window should appear:
 
 ![Lynsyn Viewer](images/lynsyn_viewer.png)
 
