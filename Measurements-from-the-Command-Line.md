@@ -31,7 +31,7 @@ Data from lynsyn_sampler is stored in a CSV file.  The default is "output.csv", 
 
 ## Import Data into Lynsyn Viewer
 
-Open the lynsyn_viewer application by pressing Alt-F2 and then typing lynsyn_viewer.  The following window should appear:
+Open the lynsyn_viewer application.  The following window should appear:
 
 ![Lynsyn Viewer](images/lynsyn_viewer.png)
 
