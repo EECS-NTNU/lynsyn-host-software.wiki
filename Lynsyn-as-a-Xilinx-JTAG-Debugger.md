@@ -4,11 +4,11 @@ Lynsyn can be used for general JTAG tasks when using Xilinx Vivado.  Lynsyn is n
 
 Make sure the Lynsyn tools are installed.  See [[Installation]] if you have not already done so. 
 
-For Lynsyn to work with Vivado, an XVC server must be started and run in the background at all times while using Lynsyn with Vivado.  This server is called [[lynsyn_xvc]] and is run from the linux terminal.  Open a terminal (see [[Installation]] if you do not know how to do this) and type in the following command:
+For Lynsyn to work with Vivado, an XVC server must be started and run in the background at all times while using Lynsyn with Vivado.  This server is called [[lynsyn_xvc]].  In Ubuntu, open a terminal (see [[Installation on Linux]] if you do not know how to do this) and type in the following command:
 
 `lynsyn_xvc`
 
-Leave the terminal open with lynsyn_xvc running. 
+In windows, open the lynsyn_xvc application from the Lynsyn folder and make sure to allow network access.  Leave the terminal open with lynsyn_xvc running. 
 
 # Usage from Vivado Hardware Manager
 
