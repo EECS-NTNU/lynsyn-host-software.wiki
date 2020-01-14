@@ -4,7 +4,7 @@ The lynsyn_sampler can be used to do measurements from the command line.  Result
 
 This tool is used from the command line.  Explanation of all command line options are shown when entering the following:
 
-`$ lynsyn_sampler --help`
+`lynsyn_sampler --help`
 
 # Examples
 
