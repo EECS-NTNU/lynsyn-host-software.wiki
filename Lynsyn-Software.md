@@ -9,7 +9,6 @@ For users:
 For developers:
 * [[lynsyn_tester]]: Program to test, initialize and calibrate lynsyn boards. 
 * [[liblynsyn]]: C library handling all communication with lynsyn.  Can be used to create new software for Lynsyn. 
-* [[lynsyn firmware]]: The firmware for the lynsyn boards
 
 Configuration:
 * Setting up the [[JTAG device list]]
