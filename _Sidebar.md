@@ -12,7 +12,6 @@
   * [[lynsyn_xvc]]
   * [[lynsyn_tester]]
   * [[liblynsyn]]
-  * [[lynsyn-firmware]]
   * [[JTAG device list]]
 * Guides
   * [[General Power Measurements]]
