@@ -19,9 +19,9 @@ The following shunt resistors are mounted as default:
 
 | Sensor | Shunt resistor | Shunt size | Current range |
 |--------|----------------|------------|---------------|
-| S1     | R4             | 0.025 ohm  | 0A - 2.5A     |
-| S2     | R5             | 0.05 ohm   | 0A - 1.25A    |
-| S3     | R6             | 0.1 ohm    | 0mA - 125mA   |
+| S1     | R4             | 0.025 ohm  | 0A - 5A       |
+| S2     | R5             | 0.05 ohm   | 0A - 2.5A     |
+| S3     | R6             | 0.1 ohm    | 0A - 1.25A    |
 
 Some variations exist, your board may be configured differently.  Information about your specific board can be found in the lynsyn_viewer application. 
 
