@@ -8,7 +8,7 @@
  
 # Current Sensors
 
-Some variations exist, your board may be configured differently from the defaults listed here.  Information about your specific board can be found in the about-menu of the lynsyn_viewer application. 
+Some variations exist, your board may be configured differently from the defaults listed here.  _Information about your specific board can be found in the about-menu of the lynsyn_viewer application._ 
 
 | Shunt size (Rs) | Current range HW 3.0 | Current range HW 3.1 |
 |-----------------|----------------------|----------------------|
