@@ -4,7 +4,7 @@
 
 # Ports
 
-![Lynsyn Lite ports](images/lynsyn_lite_ports.jpg)
+![Lynsyn Lite ports](images/lynsyn_lite_ports.png)
  
 # Current Sensors
 
