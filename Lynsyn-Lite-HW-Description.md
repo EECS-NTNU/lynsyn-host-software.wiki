@@ -6,9 +6,9 @@
 
 | Shunt size (Rs) | Current range HW 3.0 | Current range HW 3.1 |
 |-----------------|----------------------|----------------------|
-| 0.05 ohm        |  0A - 2.5A           |  0A - 2.5A           |
-| 0.1 ohm         |  0A - 1.25A          |  0A - 1.25A          |
-| 1 ohm           | 0mA - 125mA          | 0mA - 125mA          |
+| 0.05 ohm        |  0A - 1A             |  0A - 2.5A           |
+| 0.1 ohm         |  0A - 0.5A           |  0A - 1.25A          |
+| 1 ohm           | 0mA - 0.125mA        | 0mA - 125mA          |
 
 The size of the shunt resistors R4-R6 determines the current range of the sensors S1-S3.  Best precision and accuracy is achieved when the current range is as small as possible.  The shunt resistor must, therefore, be chosen based on the application.  The table above shows example shunt sizes and corresponding current ranges.  If these ranges are not enough, the following equation can be used to calculate a suitable value for Rs:
 
