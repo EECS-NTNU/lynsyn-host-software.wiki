@@ -14,7 +14,7 @@ The size of the shunt resistors R4-R6 determines the current range of the sensor
 
 HW 3.0: Rs = 0.125 / Imax
 
-HW 3.1: Rs = 
+HW 3.1: Rs = 0.025 / Imax
 
 The following shunt resistors are mounted as default:
 
