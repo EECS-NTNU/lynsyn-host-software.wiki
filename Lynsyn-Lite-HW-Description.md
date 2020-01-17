@@ -12,9 +12,9 @@
 
 The size of the shunt resistors R4-R6 determines the current range of the sensors S1-S3.  Best precision and accuracy is achieved when the current range is as small as possible.  The shunt resistor must, therefore, be chosen based on the application.  The table above shows example shunt sizes and corresponding current ranges.  If these ranges are not enough, the following equation can be used to calculate a suitable value for Rs:
 
-HW 3.0: Rs = 0.125 / Imax
+HW 3.0: Rs = 0.025 / Imax
 
-HW 3.1: Rs = 0.025 / Imax
+HW 3.1: Rs = 0.125 / Imax
 
 The following shunt resistors are mounted as default:
 
