@@ -22,6 +22,8 @@ The following shunt resistors are mounted as default:
 | S2     | R5             | 0.1 ohm    | 0A - 1.25A    |
 | S3     | R6             | 1 ohm      | 0mA - 125mA   |
 
+Some variations exist, your board may be configured differently. 
+
 # Voltage Sensors
 
 All power sensors have the same configuration for the voltage sensor.  The maximum range of the voltage sensor is set by the voltage dividers R7-R8 (sensor S1), R9-R10 (sensor S2) and R11-R12 (sensor S3).  This is by default chosen such that the voltage range is from 0V - 23V. 
