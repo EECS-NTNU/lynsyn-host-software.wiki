@@ -2,6 +2,10 @@
 
 [Schematic](files/lynsyn_lite_schematic.pdf)
 
+# Ports
+
+![Lynsyn Lite ports](images/lynsyn_lite_ports.jpg)
+ 
 # Current Sensors
 
 | Shunt size (Rs) | Current range HW 3.0 | Current range HW 3.1 |
