@@ -26,13 +26,13 @@ You will need to have sudo (super user) permissions to do this.  Make sure to an
 
 Download the source code by entering the following command:
 
-`git clone https://github.com/EECS-NTNU/lynsyn.git`
+`git clone https://github.com/EECS-NTNU/lynsyn-host-software.git`
 
 # Compile
 
 1. Go to the source directory:
 
-`cd lynsyn`
+`cd lynsyn-host-software`
 
 2. Enter the following commands:
 
