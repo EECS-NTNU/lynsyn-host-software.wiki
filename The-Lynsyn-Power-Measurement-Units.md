@@ -30,3 +30,9 @@ This wiki explains both the hardware boards that exist and the accompanying soft
 * [[Measurements from the Command Line]]
 * [[Lynsyn as a Xilinx JTAG Debugger]]
 
+# Using Lynsyn for Research
+If you use Lynsyn for scientific purposes, we would appreciate if you could cite the following paper:
+
+_"Lynsyn and LynsynLite: The STHEM Power Measurement Units"_; Asbjørn Djupdal, Björn Gottschall, Fatemeh Ghasemi and Magnus Jahre; to appear in _"Towards Ubiquitous Low-power Image Processing Platforms"_; Magnus Jahre, Diana Göhringer and Philippe Millet (Editors); Springer; 2020
+
+A preprint of this chapter can be made available upon explicit request.
