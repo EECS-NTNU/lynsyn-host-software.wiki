@@ -22,9 +22,9 @@ In addition, all ARM cores must have a corresponding line in the jtagdevices fil
 
 `architecture pidr0 pidr0mask pidr1 pidr1mask pidr2 pidr2mask pidr3 pidr3mask pidr4 pidr4mask`
 
-architecture: One of the following: armv7 or armv8
-pidrX: The contents of the core's pidr register X
-pidrXmask: A bitmask used to specify which bits in the pidrX register are significant
+* architecture: One of the following: armv7 or armv8
+* pidrX: The contents of the core's pidr register X
+* pidrXmask: A bitmask used to specify which bits in the pidrX register are significant
 
 Example for the ARM core Cortex A9:
 `armv7 0x9 0xff 0xbc 0xff 0xb 0x0f 0 0 0x4 0x0f`
