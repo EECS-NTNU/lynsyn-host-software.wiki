@@ -16,6 +16,7 @@ This wiki explains both the hardware boards that exist and the accompanying soft
 
 # General Information
 
+* [[Supported Platforms]]
 * [[Installation]]:
   * [[Installing on Linux]]
   * [[Installing on Windows]]
