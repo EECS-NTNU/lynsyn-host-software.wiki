@@ -3,9 +3,9 @@ Lynsyn supports power sampling of any source as long as voltage and current are 
 For program counter sampling (source code correlation), the board must be an ARM Cortex A device and have a JTAG connector.  In principle, all Cortex A devices are supported (possibly with some changes to the [[JTAG device list]] file. 
 
 The following boards are confirmed to work:
-* Zedboard
-* NVIDIA Jetson TX2
-* Raspberry Pi 4
-* Ultra96
+* Zedboard (Cortex A9)
+* NVIDIA Jetson TX2 (Cortex A57)
+* Raspberry Pi 4 (Cortex A72)
+* Ultra96 (Cortex A53)
 
 
