@@ -1,6 +1,8 @@
+# The Lynsyn Power Measurement Units
+
 Lynsyn is a power measurement device designed to perform power profiling of applications running on ARM Cortex A based systems.  Although designed for ARM systems, it can be used as a generic power profiling tool. Lynsyn is fully compatible with widely used development platforms such as the Zedboard, the NVIDIA Jetson TX2 and the Raspberry Pi 4. 
 
-# Features
+## Features
 
 * Several independent power sensors
   * 3 for Lynsyn Lite (each measures both voltage and current)
@@ -14,7 +16,7 @@ Lynsyn is a power measurement device designed to perform power profiling of appl
 
 This wiki explains both the hardware boards that exist and the accompanying software.  If you are new to Lynsyn and its software, we recommend you to first go trough the guide explaining the task you are interested in. 
 
-# General Information
+## General Information
 
 * [[Target Platform Information]]
 * [[Installation]]:
@@ -23,14 +25,14 @@ This wiki explains both the hardware boards that exist and the accompanying soft
 * [[Lynsyn Hardware]]
 * [[Lynsyn Software]]
 
-# Guides
+## Guides
 
 * [[General Power Measurements]]
 * [[Power Profiling an ARM Application]]
 * [[Measurements from the Command Line]]
 * [[Lynsyn as a Xilinx JTAG Debugger]]
 
-# Using Lynsyn for Research
+## Using Lynsyn for Research
 If you use Lynsyn for scientific purposes, we would appreciate if you could cite the following paper:
 
 _"Lynsyn and LynsynLite: The STHEM Power Measurement Units"_; Asbjørn Djupdal, Björn Gottschall, Fatemeh Ghasemi and Magnus Jahre; to appear in _"Towards Ubiquitous Low-power Image Processing Platforms"_; Magnus Jahre, Diana Göhringer and Philippe Millet (Editors); Springer; 2020
