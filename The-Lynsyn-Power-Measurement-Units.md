@@ -4,7 +4,7 @@ Lynsyn is a power measurement device designed to perform power profiling of appl
 
 * Several independent power sensors
   * 3 for Lynsyn Lite (each measures both voltage and current)
-  * 7 for Lynsyn Original (current only)
+  * 7 for Lynsyn (current only)
 * Correlates power measurements with source code by sampling program counters over JTAG
   * JTAG sampling supports ARM Cortex A cores
 * Can sample continuously with up to 10kHz sampling frequency
