@@ -4,7 +4,7 @@ Lynsyn supports power sampling of any system as long as voltage and current are 
 
 # Program Counter Sampling
 
-For program counter sampling (source code correlation), the board must be an ARM Cortex A device and have a JTAG connector.  In principle, all Cortex A devices are supported (possibly with some changes to the [[JTAG device list]] file. 
+For program counter sampling (source code correlation), the board must be an ARM Cortex A device and have a JTAG connector.  All Cortex A devices should be supported (possibly with some changes to the [[JTAG device list]] file. 
 
 The following boards are confirmed to work:
 * Zedboard (Cortex A9)
