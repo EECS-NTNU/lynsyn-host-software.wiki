@@ -1,4 +1,4 @@
-Lynsyn is a power measurement device designed to perform power profiling of applications running on ARM Cortex A based systems.  Allthough designed for ARM systems, it can be used as a generic power profiling tool.  
+Lynsyn is a power measurement device designed to perform power profiling of applications running on ARM Cortex A based systems.  Although designed for ARM systems, it can be used as a generic power profiling tool. Lynsyn is fully compatible with widely used development platforms such as the Zedboard, the NVIDIA Jetson TX2 and the Raspberry Pi 4. 
 
 # Features
 
