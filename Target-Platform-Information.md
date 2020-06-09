@@ -1,6 +1,6 @@
 # Power Sampling
 
-Lynsyn supports power sampling of any source as long as voltage and current are within the boards limits.  These limits depend on your board configuration and can be found by investigating the "Lynsyn HW Information" dialog in the [[lynsyn_viewer]] application. 
+Lynsyn supports power sampling of any system as long as voltage and current are within the boards limits.  These limits depend on your board configuration and can be found by investigating the "Lynsyn HW Information" dialog in the [[lynsyn_viewer]] application. 
 
 # Program Counter Sampling
 
