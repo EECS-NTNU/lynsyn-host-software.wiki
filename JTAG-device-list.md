@@ -27,5 +27,6 @@ In addition, all ARM cores must have a corresponding line in the jtagdevices fil
 * pidrXmask: A bitmask used to specify which bits in the pidrX register are significant
 
 Example for the ARM core Cortex A9:
+
 `armv7 0x9 0xff 0xbc 0xff 0xb 0x0f 0 0 0x4 0x0f`
 
