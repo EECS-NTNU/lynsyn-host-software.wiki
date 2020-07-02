@@ -18,7 +18,10 @@ Type in "konsole" and press enter.  The following window appears:
 
 Install the dependencies by entering the following command:
 
-`sudo apt install build-essential qt5-default libqt5sql5-sqlite libusb-1.0 git`
+**Ubuntu 18.04 and before:**  
+`sudo apt install build-essential qt5-default libqt5sql5-sqlite libusb-1.0 git`  
+**Ubuntu 20.04:**  
+`sudo apt install build-essential qt5-default libqt5sql5-sqlite libusb-1.0-0-dev git`  
 
 You will need to have sudo (super user) permissions to do this.  Make sure to answer Y to any questions.
 
