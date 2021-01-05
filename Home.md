@@ -35,4 +35,4 @@ This wiki explains both the hardware boards that exist and the accompanying soft
 ## Using Lynsyn for Research
 If you use Lynsyn for scientific purposes, we would appreciate if you could cite the following paper:
 
-[_"Lynsyn and LynsynLite: The STHEM Power Measurement Units"_](http://doi.org/10.1007/978-3-030-53532-2_6); Asbjørn Djupdal, Björn Gottschall, Fatemeh Ghasemi and Magnus Jahre; to appear in [_"Towards Ubiquitous Low-power Image Processing Platforms"_](https://www.springer.com/gp/book/9783030535315); Magnus Jahre, Diana Göhringer and Philippe Millet (Editors); Springer; 2021
+[_"Lynsyn and LynsynLite: The STHEM Power Measurement Units"_](http://doi.org/10.1007/978-3-030-53532-2_6); Asbjørn Djupdal, Björn Gottschall, Fatemeh Ghasemi and Magnus Jahre; in [_"Towards Ubiquitous Low-power Image Processing Platforms"_](https://www.springer.com/gp/book/9783030535315); Magnus Jahre, Diana Göhringer and Philippe Millet (Editors); Springer; 2021
