@@ -24,7 +24,9 @@ Install the dependencies by entering the following command:
 You will need to have sudo (super user) permissions to do this.  Make sure to answer Y to any questions.
 
 The qmake command must point to qmake6.  This can be done with the qtchooser command, or by executing the following commands:
+
 `sudo rm -f /usr/bin/qmake`
+
 `sudo ln -s /usr/bin/qmake6 /usr/bin/qmake`
 
 # Download Source Code
