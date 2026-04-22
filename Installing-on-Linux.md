@@ -19,6 +19,7 @@ Type in "konsole" and press enter.  The following window appears:
 Install the dependencies by entering the following command:
  
 **Ubuntu 24.04:**
+
 `sudo apt install build-essential libusb-1.0-0-dev git qt6-base-dev qtchooser qmake6 qt6-base-dev-tools`
 
 You will need to have sudo (super user) permissions to do this.  Make sure to answer Y to any questions.
