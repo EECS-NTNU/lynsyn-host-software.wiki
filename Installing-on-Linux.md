@@ -14,11 +14,9 @@ Type in "konsole" and press enter.  The following window appears:
 
 ![Konsole](images/konsole.png)
 
-# Install Dependencies
+# Install Dependencies (Ubuntu 24.04)
 
 Install the dependencies by entering the following command:
- 
-**Ubuntu 24.04:**
 
 `sudo apt install build-essential libusb-1.0-0-dev git qt6-base-dev qtchooser qmake6 qt6-base-dev-tools`
 
